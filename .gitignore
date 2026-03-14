@@ -1,0 +1,27 @@
+# Maven build output
+target/
+
+# Keep release jars
+!releases/*.jar
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Java compiled files
+*.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.swp
+
+# Maven local repo
+.m2/
